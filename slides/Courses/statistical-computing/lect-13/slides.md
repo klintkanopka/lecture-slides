@@ -7,7 +7,7 @@ info: |
   ## APSTA-GE 2352: StatComp
   Lecture 13
   Model Evaluation; Cross Validation; Out of Sample Metrics
-date: 2025-12-04
+date: 2026-12-03
 class: text-center
 routerMode: hash
 download: true
