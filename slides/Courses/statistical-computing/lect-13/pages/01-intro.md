@@ -25,6 +25,10 @@ level: 2
 
 - PS7 is posted
   - It's your last one!
+  - Due Sunday, December 20
+  - It's late on Monday
+  - If it's not in on Monday we don't look at it
+  - It's fun! You take what we do today and _parallelize_ it
 - After today:
   - One more lecture
   - One more lab
